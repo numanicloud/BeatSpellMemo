@@ -38,7 +38,7 @@
        id="swatch14"
        inkscape:swatch="solid">
       <stop
-         style="stop-color:#f8fe72;stop-opacity:1;"
+         style="stop-color:#E8CA14;stop-opacity:1;"
          offset="0"
          id="stop14" />
     </linearGradient>
@@ -46,7 +46,7 @@
        id="swatch8"
        inkscape:swatch="solid">
       <stop
-         style="stop-color:#f8fe72;stop-opacity:0;"
+         style="stop-color:#E8CA14;stop-opacity:0;"
          offset="0"
          id="stop8" />
     </linearGradient>
@@ -56,7 +56,7 @@
      inkscape:groupmode="layer"
      id="layer1">
     <rect
-       style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
+       style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
        id="rect1"
        width="63.669144"
        height="63.669144"
@@ -64,60 +64,60 @@
        y="-25.458786"
        transform="rotate(45)" />
     <circle
-       style="display:inline;fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
+       style="display:inline;fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
        id="path1"
        cx="113.53717"
        cy="77.533012"
-       r="5.9804831"
+       r="8.97072465"
        inkscape:label="beat-top" />
     <circle
-       style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1"
+       style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1"
        id="circle1"
        cx="136.04762"
        cy="100.04346"
-       r="3.9869869"
+       r="5.98048035"
        inkscape:label="beat-right-top" />
     <circle
-       style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
+       style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
        id="circle2"
        cx="158.55806"
        cy="122.55389"
-       r="5.9804831"
+       r="8.97072465"
        inkscape:label="beat-right" />
     <circle
-       style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1"
+       style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1"
        id="circle5"
        cx="136.04762"
        cy="145.06433"
-       r="3.9869869"
+       r="5.98048035"
        inkscape:label="beat-right-bottom" />
     <circle
-       style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
+       style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
        id="circle3"
        cx="113.53717"
        cy="167.57478"
-       r="5.9804831"
+       r="8.97072465"
        inkscape:label="beat-bottom" />
     <circle
-       style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1"
+       style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1"
        id="circle6"
        cx="91.026733"
        cy="145.06433"
-       r="3.9869869"
+       r="5.98048035"
        inkscape:label="beat-left-bottom" />
     <circle
-       style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
+       style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
        id="circle4"
        cx="68.516289"
        cy="122.55389"
-       r="5.9804831"
+       r="8.97072465"
        inkscape:label="beat-left" />
     <circle
-       style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1"
+       style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1"
        id="circle7"
        cx="91.026733"
        cy="100.04346"
-       r="3.9869869"
+       r="5.98048035"
        inkscape:label="beat-left-top" />
     <g
        id="g10"
@@ -125,11 +125,11 @@
        style="display:inline;stroke-width:1.1;stroke-dasharray:none"
        inkscape:label="b4">
       <circle
-         style="fill:#f8fe72;fill-opacity:1;stroke:#faff8b;stroke-width:1.1;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+         style="fill:#E8CA14;fill-opacity:1;stroke:#E8CA14;stroke-width:1.1;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
          id="circle8"
          cx="157.88495"
          cy="59.418705"
-         r="5.9804831" />
+         r="8.97072465" />
       <text
          xml:space="preserve"
          style="font-size:10.6788px;writing-mode:lr-tb;direction:ltr;fill:#131305;fill-opacity:1;stroke:none;stroke-width:1.1;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
@@ -148,11 +148,11 @@
        style="stroke-width:1.1;stroke-dasharray:none"
        inkscape:label="b4-sample">
       <circle
-         style="fill:#f8fe72;fill-opacity:1;stroke:#faff8b;stroke-width:1.1;stroke-linecap:round;stroke-opacity:1;stroke-dasharray:none"
+         style="fill:#E8CA14;fill-opacity:1;stroke:#FA57A0;stroke-width:1.1;stroke-linecap:round;stroke-opacity:1;stroke-dasharray:none"
          id="circle10"
          cx="157.88495"
          cy="59.418705"
-         r="5.9804831" />
+         r="8.97072465" />
       <text
          xml:space="preserve"
          style="font-size:10.6788px;writing-mode:lr-tb;direction:ltr;fill:#131305;fill-opacity:1;stroke:none;stroke-width:1.1;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
@@ -171,11 +171,11 @@
        style="stroke-width:1.15055137;stroke-dasharray:none"
        inkscape:label="b8">
       <circle
-         style="fill:#f8fe72;fill-opacity:1;stroke:#faff8b;stroke-width:1.15055137;stroke-linecap:round;stroke-opacity:1;stroke-dasharray:none"
+         style="fill:#E8CA14;fill-opacity:1;stroke:#E8CA14;stroke-width:1.15055137;stroke-linecap:round;stroke-opacity:1;stroke-dasharray:none"
          id="circle12"
          cx="157.88495"
          cy="59.418705"
-         r="5.9804831" />
+         r="8.97072465" />
       <text
          xml:space="preserve"
          style="font-size:10.6788px;writing-mode:lr-tb;direction:ltr;fill:#131305;fill-opacity:1;stroke:none;stroke-width:1.15055137;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
@@ -194,11 +194,11 @@
        style="stroke-width:1.15055137;stroke-dasharray:none"
        inkscape:label="b8-sample">
       <circle
-         style="fill:#f8fe72;fill-opacity:1;stroke:#faff8b;stroke-width:1.15055137;stroke-linecap:round;stroke-opacity:1;stroke-dasharray:none"
+         style="fill:#E8CA14;fill-opacity:1;stroke:#FA57A0;stroke-width:1.15055137;stroke-linecap:round;stroke-opacity:1;stroke-dasharray:none"
          id="circle11"
          cx="157.88495"
          cy="59.418705"
-         r="5.9804831" />
+         r="8.97072465" />
       <text
          xml:space="preserve"
          style="font-size:10.6788px;writing-mode:lr-tb;direction:ltr;fill:#131305;fill-opacity:1;stroke:none;stroke-width:1.15055137;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
@@ -217,11 +217,11 @@
        style="stroke-width:1.1;stroke-dasharray:none"
        inkscape:label="a">
       <circle
-         style="fill:#50c4df;fill-opacity:1;stroke:#50c4df;stroke-width:1.1;stroke-linecap:round;stroke-opacity:1;stroke-dasharray:none"
+         style="fill:#00ACF7;fill-opacity:1;stroke:#00ACF7;stroke-width:1.1;stroke-linecap:round;stroke-opacity:1;stroke-dasharray:none"
          id="circle14"
          cx="165.42957"
          cy="101.37409"
-         r="5.9804831" />
+         r="8.97072465" />
       <text
          xml:space="preserve"
          style="font-size:10.6788px;writing-mode:lr-tb;direction:ltr;fill:#131305;fill-opacity:1;stroke:none;stroke-width:1.1;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
@@ -240,11 +240,11 @@
        style="stroke-width:1.1;stroke-dasharray:none"
        inkscape:label="a-sample">
       <circle
-         style="fill:#50c4df;fill-opacity:1;stroke:#50c4df;stroke-width:1.1;stroke-linecap:round;stroke-opacity:1;stroke-dasharray:none"
+         style="fill:#00ACF7;fill-opacity:1;stroke:#FA57A0;stroke-width:1.1;stroke-linecap:round;stroke-opacity:1;stroke-dasharray:none"
          id="circle13"
          cx="165.42957"
          cy="101.37409"
-         r="5.9804831" />
+         r="8.97072465" />
       <text
          xml:space="preserve"
          style="font-size:10.6788px;writing-mode:lr-tb;direction:ltr;fill:#131305;fill-opacity:1;stroke:none;stroke-width:1.1;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"

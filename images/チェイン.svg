@@ -4,7 +4,7 @@
 <svg
    width="32mm"
    height="32mm"
-   viewBox="0 0 32 32"
+   viewBox="-1 -1 34 34"
    version="1.1"
    id="svg-root"
    sodipodi:docname="チェイン.svg"
@@ -45,7 +45,7 @@
      id="rhythm-layer"
      transform="scale(0.3076923076923077) translate(-61.537 -70.554)">
     <rect
-       style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
+       style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
        id="rhythm-diamond"
        width="63.669144"
        height="63.669144"
@@ -53,60 +53,60 @@
        y="-25.458786"
        transform="rotate(45)" />
     <circle
-       style="display:inline;fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
+       style="display:inline;fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
        id="beat-top"
        cx="113.53717"
        cy="77.533012"
-       r="5.9804831"
+       r="8.97072465"
        inkscape:label="beat-top" />
     <circle
-       style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1"
+       style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1"
        id="beat-right-top"
        cx="136.04762"
        cy="100.04346"
-       r="3.9869869"
+       r="5.98048035"
        inkscape:label="beat-right-top" />
     <circle
-       style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
+       style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
        id="beat-right"
        cx="158.55806"
        cy="122.55389"
-       r="5.9804831"
+       r="8.97072465"
        inkscape:label="beat-right" />
     <circle
-       style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1"
+       style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1"
        id="beat-right-bottom"
        cx="136.04762"
        cy="145.06433"
-       r="3.9869869"
+       r="5.98048035"
        inkscape:label="beat-right-bottom" />
     <circle
-       style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
+       style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
        id="beat-bottom"
        cx="113.53717"
        cy="167.57478"
-       r="5.9804831"
+       r="8.97072465"
        inkscape:label="beat-bottom" />
     <circle
-       style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1"
+       style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1"
        id="beat-left-bottom"
        cx="91.026733"
        cy="145.06433"
-       r="3.9869869"
+       r="5.98048035"
        inkscape:label="beat-left-bottom" />
     <circle
-       style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
+       style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1"
        id="beat-left"
        cx="68.516289"
        cy="122.55389"
-       r="5.9804831"
+       r="8.97072465"
        inkscape:label="beat-left" />
     <circle
-       style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1"
+       style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1"
        id="beat-left-top"
        cx="91.026733"
        cy="100.04346"
-       r="3.9869869"
+       r="5.98048035"
        inkscape:label="beat-left-top" />
     <g
        id="note-3-right-B"
@@ -116,8 +116,8 @@
          id="note-3-right-B-circle"
          cx="158.55806"
          cy="122.55389"
-         r="5.9804831"
-         style="fill:#f8fe72;fill-opacity:1;stroke:#faff8b;stroke-width:1.1;stroke-linecap:round;stroke-opacity:1" />
+         r="8.97072465"
+         style="fill:#E8CA14;fill-opacity:1;stroke:#E8CA14;stroke-width:1.1;stroke-linecap:round;stroke-opacity:1" />
       <text
          id="note-3-right-B-text"
          x="158.55806"
@@ -134,8 +134,8 @@
          id="note-4-right-bottom-A-circle"
          cx="136.04762"
          cy="145.06433"
-         r="3.9869869"
-         style="fill:#50c4df;fill-opacity:1;stroke:#50c4df;stroke-width:0.766993;stroke-linecap:round;stroke-opacity:1" />
+         r="5.98048035"
+         style="fill:#00ACF7;fill-opacity:1;stroke:#00ACF7;stroke-width:0.766993;stroke-linecap:round;stroke-opacity:1" />
       <text
          id="note-4-right-bottom-A-text"
          x="136.04762"
@@ -152,8 +152,8 @@
          id="circle1"
          cx="158.55806"
          cy="122.55389"
-         r="5.9804831"
-         style="fill:#f8fe72;fill-opacity:1;stroke:#faff8b;stroke-width:1.1;stroke-linecap:round;stroke-opacity:1" />
+         r="8.97072465"
+         style="fill:#E8CA14;fill-opacity:1;stroke:#E8CA14;stroke-width:1.1;stroke-linecap:round;stroke-opacity:1" />
       <text
          id="text1"
          x="158.55806"

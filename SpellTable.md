@@ -11,9 +11,9 @@
 |カテゴリ|魔法|||||
 |-|-|-|-|-|-|
 |攻撃<br/>![](images/攻撃.svg)|ファイア<br/>![](images/ファイア.svg)|ウォータ<br/>![](images/ウォータ.svg)|ボルト<br/>![](images/ボルト.svg)|ニードル<br/>![](images/ニードル.svg)|ウイルス<br/>![](images/ウイルス.svg)|
-|状態<br/>![](images/状態.svg)|アタップ<br/>![](images/アタップ.svg)|デファップ<br/>![](images/デファップ.svg)|パワップ<br/>![](images/パワップ.svg)|カウンター<br/>![](images/カウンター.svg)|ポイズン<br/>![](images/ポイズン.svg)|
-|回復<br/>![](images/回復.svg)|キュア<br/>![](images/キュア.svg)|ヒール<br/>![](images/ヒール.svg)|ドレイン<br/>![](images/ドレイン.svg)|オーラ<br/>![](images/オーラ.svg)|
-|派生|フレイム<br/>![](images/フレイム.svg)|アクア<br/>![](images/アクア.svg)|サンダー<br/>![](images/サンダー.svg)|チェイン<br/>![](images/チェイン.svg)||
+|状態<br/>![](images/状態.svg)|アタップ<br/>![](images/アタップ.svg)|デファップ<br/>![](images/デファップ.svg)|パワップ(秘)<br/>![](images/パワップ.svg)|カウンター<br/>![](images/カウンター.svg)|ポイズン<br/>![](images/ポイズン.svg)|
+|回復<br/>![](images/回復.svg)|キュア<br/>![](images/キュア.svg)|ヒール<br/>![](images/ヒール.svg)|ドレイン(秘)<br/>![](images/ドレイン.svg)|オーラ(秘)<br/>![](images/オーラ.svg)|
+|派生|フレイム(秘)<br/>![](images/フレイム.svg)|アクア(秘)<br/>![](images/アクア.svg)|サンダー(秘)<br/>![](images/サンダー.svg)|チェイン(秘)<br/>![](images/チェイン.svg)||
 |聖なる魔法|エクソス<br/>![](images/エクソス.svg)|||||
 
 ## チェインのルート

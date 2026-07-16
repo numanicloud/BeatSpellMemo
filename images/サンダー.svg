@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Generated from spell-template.svg -->
+<svg width="32mm" height="32mm" viewBox="0 0 32 32" version="1.1" id="svg-root"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <g inkscape:label="Rhythm" inkscape:groupmode="layer" id="rhythm-layer" transform="scale(0.3076923076923077) translate(-61.537 -70.554)">
+    <rect style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1" id="rhythm-diamond" width="63.669144" height="63.669144" x="135.10703" y="-25.458786" transform="rotate(45)" />
+    <circle style="display:inline;fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1" id="beat-top" cx="113.53717" cy="77.533012" r="5.9804831" inkscape:label="beat-top" />
+    <circle style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1" id="beat-right-top" cx="136.04762" cy="100.04346" r="3.9869869" inkscape:label="beat-right-top" />
+    <circle style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1" id="beat-right" cx="158.55806" cy="122.55389" r="5.9804831" inkscape:label="beat-right" />
+    <circle style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1" id="beat-right-bottom" cx="136.04762" cy="145.06433" r="3.9869869" inkscape:label="beat-right-bottom" />
+    <circle style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1" id="beat-bottom" cx="113.53717" cy="167.57478" r="5.9804831" inkscape:label="beat-bottom" />
+    <circle style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1" id="beat-left-bottom" cx="91.026733" cy="145.06433" r="3.9869869" inkscape:label="beat-left-bottom" />
+    <circle style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1" id="beat-left" cx="68.516289" cy="122.55389" r="5.9804831" inkscape:label="beat-left" />
+    <circle style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1" id="beat-left-top" cx="91.026733" cy="100.04346" r="3.9869869" inkscape:label="beat-left-top" />    <g id="note-1-top-B" inkscape:label="note-1-top-B">
+      <circle id="note-1-top-B-circle" cx="113.53717" cy="77.533012" r="5.9804831" style="fill:#f8fe72;fill-opacity:1;stroke:#faff8b;stroke-width:1.1;stroke-linecap:round;stroke-opacity:1" />
+      <text id="note-1-top-B-text" x="113.53717" y="81.415012" text-anchor="middle" xml:space="preserve" style="font-size:10.6788px;writing-mode:lr-tb;direction:ltr;fill:#131305;fill-opacity:1;stroke:none;font-family:sans-serif">B</text>
+    </g>    <g id="note-3-right-B" inkscape:label="note-3-right-B">
+      <circle id="note-3-right-B-circle" cx="158.55806" cy="122.55389" r="5.9804831" style="fill:#f8fe72;fill-opacity:1;stroke:#faff8b;stroke-width:1.1;stroke-linecap:round;stroke-opacity:1" />
+      <text id="note-3-right-B-text" x="158.55806" y="126.43589" text-anchor="middle" xml:space="preserve" style="font-size:10.6788px;writing-mode:lr-tb;direction:ltr;fill:#131305;fill-opacity:1;stroke:none;font-family:sans-serif">B</text>
+    </g>    <g id="note-4-right-bottom-B" inkscape:label="note-4-right-bottom-B">
+      <circle id="note-4-right-bottom-B-circle" cx="136.04762" cy="145.06433" r="3.9869869" style="fill:#f8fe72;fill-opacity:1;stroke:#faff8b;stroke-width:0.766993;stroke-linecap:round;stroke-opacity:1" />
+      <text id="note-4-right-bottom-B-text" x="136.04762" y="147.65233" text-anchor="middle" xml:space="preserve" style="font-size:7.1187px;writing-mode:lr-tb;direction:ltr;fill:#131305;fill-opacity:1;stroke:none;font-family:sans-serif">B</text>
+    </g>    <g id="note-5-bottom-B" inkscape:label="note-5-bottom-B">
+      <circle id="note-5-bottom-B-circle" cx="113.53717" cy="167.57478" r="5.9804831" style="fill:#f8fe72;fill-opacity:1;stroke:#faff8b;stroke-width:1.1;stroke-linecap:round;stroke-opacity:1" />
+      <text id="note-5-bottom-B-text" x="113.53717" y="171.45678" text-anchor="middle" xml:space="preserve" style="font-size:10.6788px;writing-mode:lr-tb;direction:ltr;fill:#131305;fill-opacity:1;stroke:none;font-family:sans-serif">B</text>
+    </g>    <g id="note-6-left-bottom-B" inkscape:label="note-6-left-bottom-B">
+      <circle id="note-6-left-bottom-B-circle" cx="91.026733" cy="145.06433" r="3.9869869" style="fill:#f8fe72;fill-opacity:1;stroke:#faff8b;stroke-width:0.766993;stroke-linecap:round;stroke-opacity:1" />
+      <text id="note-6-left-bottom-B-text" x="91.026733" y="147.65233" text-anchor="middle" xml:space="preserve" style="font-size:7.1187px;writing-mode:lr-tb;direction:ltr;fill:#131305;fill-opacity:1;stroke:none;font-family:sans-serif">B</text>
+    </g>    <g id="note-7-left-A" inkscape:label="note-7-left-A">
+      <circle id="note-7-left-A-circle" cx="68.516289" cy="122.55389" r="5.9804831" style="fill:#50c4df;fill-opacity:1;stroke:#50c4df;stroke-width:1.1;stroke-linecap:round;stroke-opacity:1" />
+      <text id="note-7-left-A-text" x="68.516289" y="126.43589" text-anchor="middle" xml:space="preserve" style="font-size:10.6788px;writing-mode:lr-tb;direction:ltr;fill:#131305;fill-opacity:1;stroke:none;font-family:sans-serif">A</text>
+    </g>  </g>
+</svg>

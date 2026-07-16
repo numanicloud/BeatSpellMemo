@@ -11,14 +11,14 @@
   </g>
   <g inkscape:label="Rhythm" inkscape:groupmode="layer" id="rhythm-layer" transform="scale(0.3076923076923077) translate(-61.537 -70.554)">
     <rect style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1" id="rhythm-diamond" width="63.669144" height="63.669144" x="135.10703" y="-25.458786" transform="rotate(45)" />
-    <circle style="display:inline;fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1" id="beat-top" cx="113.53717" cy="77.533012" r="8.97072465" inkscape:label="beat-top" />
-    <circle style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1" id="beat-right-top" cx="136.04762" cy="100.04346" r="5.98048035" inkscape:label="beat-right-top" />
+    <circle style="display:inline;fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:0.25" id="beat-top" cx="113.53717" cy="77.533012" r="8.97072465" inkscape:label="beat-top" />
+    <circle style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:0.25" id="beat-right-top" cx="136.04762" cy="100.04346" r="5.98048035" inkscape:label="beat-right-top" />
     <circle style="fill:#ffffff;fill-opacity:0;stroke:#FA57A0;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1" id="beat-right" cx="158.55806" cy="122.55389" r="8.97072465" inkscape:label="beat-right" />
-    <circle style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1" id="beat-right-bottom" cx="136.04762" cy="145.06433" r="5.98048035" inkscape:label="beat-right-bottom" />
-    <circle style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1" id="beat-bottom" cx="113.53717" cy="167.57478" r="8.97072465" inkscape:label="beat-bottom" />
-    <circle style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1" id="beat-left-bottom" cx="91.026733" cy="145.06433" r="5.98048035" inkscape:label="beat-left-bottom" />
-    <circle style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1" id="beat-left" cx="68.516289" cy="122.55389" r="8.97072465" inkscape:label="beat-left" />
-    <circle style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:1" id="beat-left-top" cx="91.026733" cy="100.04346" r="5.98048035" inkscape:label="beat-left-top" />
+    <circle style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:0.25" id="beat-right-bottom" cx="136.04762" cy="145.06433" r="5.98048035" inkscape:label="beat-right-bottom" />
+    <circle style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:0.25" id="beat-bottom" cx="113.53717" cy="167.57478" r="8.97072465" inkscape:label="beat-bottom" />
+    <circle style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:0.25" id="beat-left-bottom" cx="91.026733" cy="145.06433" r="5.98048035" inkscape:label="beat-left-bottom" />
+    <circle style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:0.25" id="beat-left" cx="68.516289" cy="122.55389" r="8.97072465" inkscape:label="beat-left" />
+    <circle style="fill:#ffffff;fill-opacity:0;stroke:#00ACF7;stroke-width:0.440972;stroke-linecap:round;stroke-opacity:0.25" id="beat-left-top" cx="91.026733" cy="100.04346" r="5.98048035" inkscape:label="beat-left-top" />
     <g id="note-1-top-B" inkscape:label="note-1-top-B">
       <circle id="note-1-top-B-circle" cx="113.53717" cy="77.533012" r="8.97072465" style="fill:#E8CA14;fill-opacity:1;stroke:#FA57A0;stroke-width:1.1;stroke-linecap:round;stroke-opacity:1" />
       <text id="note-1-top-B-text" x="113.53717" y="81.415012" text-anchor="middle" xml:space="preserve" style="font-size:10.6788px;writing-mode:lr-tb;direction:ltr;fill:#131305;fill-opacity:1;stroke:none;font-family:sans-serif">B</text>

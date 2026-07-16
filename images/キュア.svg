@@ -4,6 +4,11 @@
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
+  <g inkscape:label="Spell Icon" inkscape:groupmode="layer" id="spell-icon-layer" transform="scale(0.3076923076923077) translate(-61.537 -70.554)">
+    <g id="spell-icon" transform="translate(91.026733 100.04346) scale(0.087931419921875 0.08793138671875)">
+      <path id="spell-icon-shape" d="M480.25 156.355c0 161.24-224.25 324.43-224.25 324.43S31.75 317.595 31.75 156.355c0-91.41 70.63-125.13 107.77-125.13 77.65 0 116.48 65.72 116.48 65.72s38.83-65.73 116.48-65.73c37.14.01 107.77 33.72 107.77 125.14z" style="fill:#cc66aa;fill-opacity:1;stroke:none" />
+    </g>
+  </g>
   <g inkscape:label="Rhythm" inkscape:groupmode="layer" id="rhythm-layer" transform="scale(0.3076923076923077) translate(-61.537 -70.554)">
     <rect style="fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1" id="rhythm-diamond" width="63.669144" height="63.669144" x="135.10703" y="-25.458786" transform="rotate(45)" />
     <circle style="display:inline;fill:#ffffff;fill-opacity:0;stroke:#50c4df;stroke-width:0.661458;stroke-linecap:round;stroke-opacity:1" id="beat-top" cx="113.53717" cy="77.533012" r="5.9804831" inkscape:label="beat-top" />
